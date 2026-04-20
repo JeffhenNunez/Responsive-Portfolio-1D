@@ -1,0 +1,190 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+    background: #1b2a0f;
+    color: #f1f5f9;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: #424549;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-size: 2rem;
+    color: #d3dba1;
+}
+
+header p {
+    font-size: 1rem;
+    color: #cbd5f5;
+}
+
+/* Navigation */
+nav {
+    background: #020617;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+nav h1 {
+    color: #38bdf8;
+}
+
+nav a {
+    color: #f1f5f9;
+    margin-left: 15px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Sections */
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* Cards */
+.card {
+    background: #1e293b;
+    padding: 20px;
+    margin: 15px auto;
+    max-width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Project Links */
+.card a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+.card a:hover {
+    text-decoration: underline;
+}
+
+/* Skills */
+.skills ul {
+    list-style: none;
+}
+
+.skills li {
+    padding: 5px 0;
+}
+
+/* Contact Form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    margin: auto;
+}
+
+input, textarea {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+#contact {
+    background: #38bdf8;
+    color: #000;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+input :hover {
+    background: #0ea5e9;
+}
+
+/* Button */
+button {
+    margin-top: 10px;
+    padding: 10px 15px;
+    border: none;
+    background: #38bdf8;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #8ebd68;
+}
+
+/* Footer */
+footer {
+    background: #020617;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+
+
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav .links {
+        justify-content: center;
+        margin-top: 10px;
+    }
+
+    .card {
+        max-width: 90%;
+    }
+}
+
+
+@media (max-width: 480px) {
+    header {
+        padding: 20px 10px;
+    }
+
+    header h1 {
+        font-size: 1.3rem;
+    }
+
+    header p {
+        font-size: 0.9rem;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 0.9rem;
+    }
+
+    section {
+        padding: 20px 10px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+}
